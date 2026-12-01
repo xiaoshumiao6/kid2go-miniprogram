@@ -1,0 +1,56 @@
+{
+  "updatedAt": "2026-12-01T01:38:57.705Z",
+  "rows": [
+    {
+      "nameZh": "大运河水梦园",
+      "placeId": "4dd6946cdbde1a336984c04a67f24730d5de28f64a93aa8d17446ea3b2497a24",
+      "file": "venue-4dd6946cdbde-gardens-e730b3bd-2-max534-v1.jpg",
+      "schemaVersion": 1,
+      "kind": "photo",
+      "imageUrl": "https://xiaoshumiao6.github.io/kid2go-miniprogram/images/venue-4dd6946cdbde-gardens-e730b3bd-2-max534-v1.jpg",
+      "title": "大运河水梦园入口标识与园路实景（官网图片）",
+      "photographer": "未署名；来源：北京市园林绿化局(首都绿化委员会办公室)（原文标注：北京市园林绿化局(首都绿化委员会办公室)）",
+      "captureDate": "未标注（来源发布于2025-07-24）",
+      "sourcePage": "https://yllhj.beijing.gov.cn/ggfw/bjsggml/stgy/tzq/202507/t20250724_4156446.shtml",
+      "licenseLabel": "官网转载条件：公共免费资料性引用并注明来源",
+      "licenseUrl": "https://yllhj.beijing.gov.cn/zdxx/202003/t20200327_1740583.shtml",
+      "scopeZh": "来源：北京市园林绿化局(首都绿化委员会办公室)。大运河水梦园具名官网详情轮播照片，画面保留“京杭大运河水梦园”标识、园路与林地，仅展示此园的历史局部环境；不是大运河其他公园。不代表当前季相、活动、票务或所有区域开放。",
+      "changeNoticeZh": "保留来源原图。仅等比例缩小和JPEG压缩；未放大、裁切、重绘、去人物、去标记或换背景。成品534×336。页面按容器缩放、裁显，完整画面见来源。",
+      "sha256": "3a6c8f46abfcc22aa6c697b2c5f4fecefc4ba956f3142d3c5212139462140512"
+    },
+    {
+      "nameZh": "世界月季主题园",
+      "placeId": "27cc198357e446956379ffaf3e2787009a23a28327169e7a873c94581f622b31",
+      "file": "venue-27cc198357e4-gardens-974ad8b5-1-max960-v1.jpg",
+      "schemaVersion": 1,
+      "kind": "photo",
+      "imageUrl": "https://xiaoshumiao6.github.io/kid2go-miniprogram/images/venue-27cc198357e4-gardens-974ad8b5-1-max960-v1.jpg",
+      "title": "世界月季主题园月季花海与场馆建筑实景（官网图片）",
+      "photographer": "未署名；来源：北京市园林绿化局(首都绿化委员会办公室)（原文标注：北京市园林绿化局(首都绿化委员会办公室)）",
+      "captureDate": "未标注（来源发布于2022-06-15）",
+      "sourcePage": "https://yllhj.beijing.gov.cn/ggfw/bjsggml/zlgy/dxq/202206/t20220615_2741766.shtml",
+      "licenseLabel": "官网转载条件：公共免费资料性引用并注明来源",
+      "licenseUrl": "https://yllhj.beijing.gov.cn/zdxx/202003/t20200327_1740583.shtml",
+      "scopeZh": "来源：北京市园林绿化局(首都绿化委员会办公室)。世界月季主题园具名官方详情轮播的月季花海与特色场馆建筑实景，展示2022年页面发布的历史景观，不把这张盛花期照片当作冬季花况或现行活动的承诺。",
+      "changeNoticeZh": "保留来源原图。仅等比例缩小和JPEG压缩；未放大、裁切、重绘、去人物、去标记或换背景。成品960×640。页面按容器缩放、裁显，完整画面见来源。",
+      "sha256": "04be90ea44e546f1f52052375e6e2550fc0f33dabd2a487db5a92f80436134b5"
+    },
+    {
+      "nameZh": "北京市自然昆虫博物馆",
+      "placeId": "ea8b16b164296c726cf0fa14ce1e774bd2bbac7f7d5519fe50ba979a635a3bc9",
+      "file": "venue-ea8b16b16429-fengtai-2113e368-2-max960-v1.jpg",
+      "schemaVersion": 1,
+      "kind": "photo",
+      "imageUrl": "https://xiaoshumiao6.github.io/kid2go-miniprogram/images/venue-ea8b16b16429-fengtai-2113e368-2-max960-v1.jpg",
+      "title": "北京市自然昆虫博物馆蝴蝶标本展厅实景（官网图片）",
+      "photographer": "未署名；来源：北京市丰台区人民政府（原文标注：区委宣传部）",
+      "captureDate": "未标注（来源发布于2026-04-10）",
+      "sourcePage": "https://www.bjft.gov.cn/fzlm/toutiao/202604/t20260410_209970.shtml",
+      "licenseLabel": "官网转载条件：公共免费资料性引用并注明来源",
+      "licenseUrl": "https://www.bjft.gov.cn/ftq/wzsm/201811/1629e4a72ac34024bd1e995f62009976.shtml",
+      "scopeZh": "来源：北京市丰台区人民政府。丰台区委宣传部在自然昆虫博物馆开馆报道中发布的本馆展厅实景，可见蝴蝶标本展柜、展墙和参观者。只展示2026年4月历史陈列环境，不代表全部藏品、当前临展、讲解或互动项目随基础票开放。",
+      "changeNoticeZh": "保留来源原图。仅等比例缩小和JPEG压缩；未放大、裁切、重绘、去人物、去标记或换背景。成品960×712。页面按容器缩放、裁显，完整画面见来源。",
+      "sha256": "faf1d113aac0a9f95e17171c6eef2597aad9047c365d5ef65ed49fa7b4ba170b"
+    }
+  ]
+}
