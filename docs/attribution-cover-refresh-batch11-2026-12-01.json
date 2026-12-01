@@ -1,0 +1,22 @@
+{
+  "updatedAt": "2026-12-01T02:11:12.759Z",
+  "rows": [
+    {
+      "nameZh": "北京市网球运动管理中心",
+      "placeId": "074551b4170f0596c440bfdfab4ceea44f767edbb58e53ccce68802d5bcf2aa1",
+      "file": "venue-074551b4170f-sports-e4d0ec03-926-max591-v1.jpg",
+      "schemaVersion": 1,
+      "kind": "photo",
+      "imageUrl": "https://xiaoshumiao6.github.io/kid2go-miniprogram/images/venue-074551b4170f-sports-e4d0ec03-926-max591-v1.jpg",
+      "title": "网球中心球场历史航拍（2018年资料）（官网图片）",
+      "photographer": "未署名；来源：北京市体育局网站（原文标注：北京市体育局）",
+      "captureDate": "未标注（2018年赛事资料中的历史照片）",
+      "sourcePage": "https://tyj.beijing.gov.cn/bjsports/resource/cms/article/1542547/1566010/2018102617062547141.pdf",
+      "licenseLabel": "官网转载条件：注明出处并回链",
+      "licenseUrl": "https://tyj.beijing.gov.cn/bjsports/wzsm/index.html",
+      "scopeZh": "来源：北京市体育局网站。2018年赛事资料中的北京市网球运动管理中心场馆航拍，展示光彩路1号网球场及周边范围。拍摄日期未标注，属于历史资料，不代表当前设施、球场、活动、开放范围、预约或收费状态。",
+      "changeNoticeZh": "从原始PDF第89页提取独立嵌入的JPEG图像流，原PDF与图像原始字节均保留；未截页或裁切图片。仅等比例缩小和JPEG压缩；未放大、裁切、重绘、去人物、去标记或换背景。成品591×431。页面按容器缩放、裁显，完整画面见来源。",
+      "sha256": "5b439a226f007a43655307d87470301d60f8cb2dce8e5577dde0d8e3dd766fd9"
+    }
+  ]
+}
