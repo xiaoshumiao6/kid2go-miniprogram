@@ -1,0 +1,37 @@
+{
+ "purposeZh": "小芽趣玩 · 公共免费地点资料，署名与许可按每张照片所示。",
+ "rows": [
+  {
+   "nameZh": "北京瑞麟湾温泉度假酒店",
+   "file": "images/venue-ee4b8b9381cd-grounds-1e1b0cd5df0d.jpg",
+   "sha256": "1e1b0cd5df0d36545b58d46f2771f2b9571a3a42bc6d6e59f781457b5231647c",
+   "schemaVersion": 1,
+   "kind": "photo",
+   "title": "瑞麟湾温泉度假酒店园区外景",
+   "photographer": "北京顺义 · 顺义文明网 · 摄影者未单列",
+   "captureDate": "拍摄日期未注明",
+   "sourcePage": "https://www.shywm.gov.cn/newsconsultation/9148.jhtml",
+   "licenseLabel": "原始报道 · 未取得单图转载授权",
+   "licenseUrl": "https://www.shywm.gov.cn/newsconsultation/9148.jhtml",
+   "scopeZh": "顺义南彩镇酒店园区入口及周围景观，温泉开放区域请另行确认。仅展示拍摄时的场景。",
+   "changeNoticeZh": "原比例保留全图，按尺寸缩小或仅作 JPEG 压缩，保留原有水印。",
+   "imageUrl": "https://xiaoshumiao6.github.io/kid2go-miniprogram/images/venue-ee4b8b9381cd-grounds-1e1b0cd5df0d.jpg"
+  },
+  {
+   "nameZh": "人民VR科幻馆（湾里·王府井WellTown店）",
+   "file": "images/venue-6f9be888f347-grounds-41b6916163aa.jpg",
+   "sha256": "41b6916163aa9c08d0e01757c0c5eb216fd576b26a02e08aec69bd40d30b7de6",
+   "schemaVersion": 1,
+   "kind": "photo",
+   "title": "人民 VR 科幻馆放映现场",
+   "photographer": "凤凰网河北 · 摄影者未单列",
+   "captureDate": "拍摄日期未注明",
+   "sourcePage": "https://hebei.ifeng.com/c/8pWqKohNVb4",
+   "licenseLabel": "开馆报道 · 未取得单图转载授权",
+   "licenseUrl": "https://hebei.ifeng.com/c/8pWqKohNVb4",
+   "scopeZh": "通州湾里王府井馆内实拍，海洋场景为屏幕影像。仅展示拍摄时的场景。",
+   "changeNoticeZh": "原比例保留全图，按尺寸缩小或仅作 JPEG 压缩，保留原有水印。",
+   "imageUrl": "https://xiaoshumiao6.github.io/kid2go-miniprogram/images/venue-6f9be888f347-grounds-41b6916163aa.jpg"
+  }
+ ]
+}
