@@ -1,0 +1,37 @@
+{
+ "purposeZh": "小芽趣玩 · 公共免费地点资料，署名与许可按每张照片所示。",
+ "rows": [
+  {
+   "nameZh": "HI-ICE冰乐园（华熙LIVE五棵松）",
+   "file": "images/venue-fd24532336ff-culture-3e2af02c5e05.jpg",
+   "sha256": "3e2af02c5e05a9cee551446cb98ee72a2e8ae9dff86b544b8cd3d60026ebe458",
+   "schemaVersion": 1,
+   "kind": "photo",
+   "title": "五棵松 HI-ICE 冰乐园夜场冰面",
+   "photographer": "来源：北京市海淀区人民政府（北京海淀） · 原稿署名：张斌",
+   "captureDate": "2020年10月报道资料图，拍摄日期未注明",
+   "sourcePage": "https://zyk.bjhd.gov.cn/ywdt/hdywx/202010/t20201028_4430971.shtml",
+   "licenseLabel": "政府网站转载条件 · 公共免费地点资料",
+   "licenseUrl": "https://zyk.bjhd.gov.cn/bqdt/bqsm/201810/t20181020_3911352.shtml",
+   "scopeZh": "华熙LIVE·五棵松的季节性冰乐园，图为往年夜场。场地布置、营业时间及本季开放情况请以场方公告为准。",
+   "changeNoticeZh": "保留原图和来源，未修改图片文件。仅用于公共免费地点资料。",
+   "imageUrl": "https://xiaoshumiao6.github.io/kid2go-miniprogram/images/venue-fd24532336ff-culture-3e2af02c5e05.jpg"
+  },
+  {
+   "nameZh": "天坛南门剧场",
+   "file": "images/venue-90bd8537210e-culture-d88c9d7dfa36.jpg",
+   "sha256": "d88c9d7dfa3612f90e5871e672a5799b1f0e10c02e3d7895444f7abeb431b95b",
+   "schemaVersion": 1,
+   "kind": "photo",
+   "title": "天坛南门剧场内的梅兰芳专题展陈",
+   "photographer": "来源：北京市人民政府网站（首都之窗） · 原始来源：北京文博，摄影未单列",
+   "captureDate": "2026年12月报道资料图，拍摄日期未注明",
+   "sourcePage": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261211_4984318.html",
+   "licenseLabel": "政府网站转载条件 · 公共免费地点资料",
+   "licenseUrl": "https://www.beijing.gov.cn/shouye/zdxx/202512/t20251226_4365275.html",
+   "scopeZh": "图为天坛南门剧场举办梅兰芳专题艺术展时的室内布展。该展已于2026年12月15日结束，当前演出和活动请另查剧场安排。",
+   "changeNoticeZh": "保留原图和来源，未修改图片文件。仅用于公共免费地点资料。",
+   "imageUrl": "https://xiaoshumiao6.github.io/kid2go-miniprogram/images/venue-90bd8537210e-culture-d88c9d7dfa36.jpg"
+  }
+ ]
+}
