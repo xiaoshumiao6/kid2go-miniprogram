@@ -1,0 +1,37 @@
+{
+ "purposeZh": "小芽趣玩 · 公共免费地点资料，署名与许可按每张照片所示。",
+ "rows": [
+  {
+   "nameZh": "一工元运动空间（北京五棵松万达店）",
+   "file": "images/venue-d98a332a2e6a-note-2455249035-294b377509b6.jpg",
+   "sha256": "294b377509b685588f53a906645cd0b0ec18f8e22b7adfc87709f836fb2b03b4",
+   "schemaVersion": 1,
+   "kind": "photo",
+   "title": "室内多层运动设施与绳索挑战区",
+   "photographer": "闲居看世界 · 携程攻略社区",
+   "captureDate": "拍摄日期未注明",
+   "sourcePage": "https://m.ctrip.com/webapp/you/community/detail?articleId=410627225",
+   "licenseLabel": "携程攻略社区 · 非商业资料引用",
+   "licenseUrl": "https://you.ctrip.com/htmlpages/eula.html/",
+   "scopeZh": "一工元运动空间（北京五棵松万达店），室内多层运动设施与绳索挑战区。原帖发表于2026-11-21。照片仅展示拍摄时的场景，当前设施及开放情况请向场方确认。",
+   "changeNoticeZh": "完整保留携程攻略社区公开展示的图片，文件未改动。图号 2455249035。依据社区用户协议第三部分第6条，仅用于非商业、非盈利、非广告性的地点资料。",
+   "imageUrl": "https://xiaoshumiao6.github.io/kid2go-miniprogram/images/venue-d98a332a2e6a-note-2455249035-294b377509b6.jpg"
+  },
+  {
+   "nameZh": "紫玉公园",
+   "file": "images/venue-11d03d1916a3-note-2426959347-58f4b3e6cb31.jpg",
+   "sha256": "58f4b3e6cb31262b03918c0d395a455d4a7ecde1777591afacb91c567b5c8c44",
+   "schemaVersion": 1,
+   "kind": "photo",
+   "title": "柳荫下的湖面与天鹅",
+   "photographer": "华丽月魂曲 · 携程攻略社区",
+   "captureDate": "拍摄日期未注明",
+   "sourcePage": "https://m.ctrip.com/webapp/you/community/detail?articleId=396453261",
+   "licenseLabel": "携程攻略社区 · 非商业资料引用",
+   "licenseUrl": "https://you.ctrip.com/htmlpages/eula.html/",
+   "scopeZh": "紫玉公园，柳荫下的湖面与天鹅。仅展示园内景观，参观范围依园方当日安排。原帖发表于2026-10-25。照片仅展示拍摄时的场景，当前设施及开放情况请向场方确认。",
+   "changeNoticeZh": "完整保留携程攻略社区公开展示的图片，文件未改动。图号 2426959347。依据社区用户协议第三部分第6条，仅用于非商业、非盈利、非广告性的地点资料。",
+   "imageUrl": "https://xiaoshumiao6.github.io/kid2go-miniprogram/images/venue-11d03d1916a3-note-2426959347-58f4b3e6cb31.jpg"
+  }
+ ]
+}
