@@ -1,0 +1,22 @@
+{
+ "purposeZh": "小芽趣玩 · 公共免费地点资料，署名与许可按每张照片所示。",
+ "rows": [
+  {
+   "requiredCaption": "来源：罐头图库",
+   "nameZh": "趣野攀岩（龙湖北苑天街店）",
+   "file": "images/venue-35b314f8ced9-beiyuan-dc95f838d7b1.jpg",
+   "sha256": "dc95f838d7b1b194d7d8e240a8166bbb1dbef20efbebf0ea8d63407dcada6e10",
+   "schemaVersion": 1,
+   "kind": "photo",
+   "title": "室内攀岩 趣野攀岩",
+   "photographer": "xiaomaju",
+   "captureDate": "2023-09-02（EXIF记录）",
+   "sourcePage": "https://www.gttuku.com/49767.html",
+   "licenseLabel": "罐头图库 · 图片下方居中注明来源",
+   "licenseUrl": "https://www.gttuku.com/49767.html",
+   "scopeZh": "北京龙湖北苑天街店室内攀岩墙的历史实景。线路、设施与开放安排请以场馆最新信息为准。",
+   "changeNoticeZh": "仅等比例缩小和JPEG压缩，保留完整画面及原水印。",
+   "imageUrl": "https://xiaoshumiao6.github.io/kid2go-miniprogram/images/venue-35b314f8ced9-beiyuan-dc95f838d7b1.jpg"
+  }
+ ]
+}
